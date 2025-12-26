@@ -1,4 +1,4 @@
-Fonctionnalités principales
+# Fonctionnalités principales
 
 Gestion des pizzas (CRUD)
 
