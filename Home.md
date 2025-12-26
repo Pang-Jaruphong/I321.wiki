@@ -10,7 +10,7 @@ Ici tu trouveras toutes les informations utiles pour installer, utiliser et comp
 - [Installation](Installation)  
 - [Fonctionnalités](Fonctionnalités)  
 - [Documentation API (Swagger)](Swagger)  
-- [Base de données](Base de donnée) : [MCD](MCD), [MLD](MLD), [Script](Script), [Info Insert](Info Insert)
+- Base de données : [MCD](MCD), [MLD](MLD), [Script](Script), [Insert](Insert)
 
 ---
 
