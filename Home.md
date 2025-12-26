@@ -4,4 +4,4 @@ Welcome to the I321 wiki!
 
 ##  1 API de la liste complète du menu
 ##  1 API : Pizza du moment + (image) + Description (nom pizza et prix + ingrédients)
-##  1 APT avec id de chaque pizza : Structure de menu du pizzas = nom et prix + ingrédients
+##  1 API avec id de chaque pizza : Structure de menu du pizzas = nom et prix + ingrédients
