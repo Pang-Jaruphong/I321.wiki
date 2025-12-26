@@ -1,4 +1,4 @@
-Welcome to the I321 wiki!
+# consignes
 
 <img width="548" height="883" alt="menu_pizza" src="https://github.com/user-attachments/assets/737f8ff2-2030-47eb-a3db-3c9efc7fdcb1" />
 
